@@ -1,0 +1,26 @@
+# Системные файлы
+.DS_Store
+.vscode/
+
+# Резервные копии и личные данные
+backups/
+backup/
+dw/
+*.zip
+*.json
+*.csv
+*.pdf
+
+# Конфиденциальные настройки
+.env
+.env.*
+*.log
+
+# Файлы предыдущих версий
+app.js
+app-v12.js
+cat.js
+cat-v12.js
+style.css
+style-v12.css
+README-update.txt
